@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "youload"
+version = "0.1.0"
+description = "A small YouTube downloader with CLI and GUI entrypoints built on yt-dlp"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "yt-dlp>=2026.1.0,<2027.0.0",
+]
+
+[project.optional-dependencies]
+build = [
+    "pyinstaller>=6.0",
+]
+
+[project.scripts]
+youload = "youload.cli:run"
+youload-gui = "youload.gui:run"
+
+[tool.setuptools.packages.find]
+include = ["youload*"]

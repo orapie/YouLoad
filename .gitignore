@@ -1,0 +1,28 @@
+# IDE
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# OS files
+.DS_Store
+
+# Downloaded media
+download/
+
+# Generated docs
+docs/
+
+# Build output
+packaging/build/
+packaging/dist/
+dist/
