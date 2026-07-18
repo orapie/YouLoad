@@ -1,6 +1,6 @@
 # YouLoad
 
-`YouLoad` is a YouTube downloader built with Python and `yt-dlp`, with both CLI and simple macOS-style GUI entrypoints.
+YouLoad is a YouTube downloader built with Python and `yt-dlp`, with both CLI and simple macOS-style GUI entrypoints.
 
 It fetches the available formats for a video, shows user-friendly quality options, and downloads the selected result into a configurable output directory. By default, files are saved to `~/Downloads/YouLoad`.
 
